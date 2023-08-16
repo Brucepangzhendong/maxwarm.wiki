@@ -1,0 +1,4 @@
+Qingdao HongKing Maxwarm Co., Ltd. is a professional steam eye mask factory([蒸気 アイ マスク工場](https://maxwarm.cn/ja/warmer-pads/steam-eye-mask-factory.html)) in China. 
+![steam eye mask factory](https://maxwarm.cn/images/banners/steam-eye-mask-factory.jpg)
+The steam eye mask can be customized according to customers' requirements. Such as the heating duration time can be 10 minutes, 20 minutes, or 25 minutes. 
+Every steam eye mask seller want to build their own brand. And, the steam eye mask factory can customize the packaging bag with customers' brand. If you want to OEM/ODM steam eye mask, maxwarm will be your choice.
